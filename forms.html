@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <!-- In this file we will learn about forms in html. write input tag then we write type= "text" then "email" for email, "type= submit" for submit button ans so on  -->
+     <!-- div tag is used to group elements or block element togther -->
+    <h2>this is a HTML form</h2>
+    <form action="backend.py">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+        </div>      
+        <br>
+        <div>
+            <label for="role"></label>Role:</label>
+            <input type="role" id="role" name="role">
+        </div>
+        <br>
+        <div>
+            <label for="dob"></label>Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+        </div>  
+        <br>
+        <div>
+            <label for="date"></label>Date:</label>
+            <input type="date" id="date" name="date">
+        </div>  
+        <br>
+        <div>
+            <label for="bonus">Bonus:</label>
+            <input type="number" id="bonus" name="bonus">
+        </div>  
+        <br>
+        <div>
+            <label for="student">Are you a student?</label>
+            <input type="checkbox" id="student" name="student">
+        </div>      
+        <br>
+        <div>
+            <label for="gender">Gender:</label>
+            Male <input type="radio" id="male" name="gender" value="male">
+            Female <input type="radio" id="female" name="gender" value="female">
+            other <input type="radio" id="other" name="gender" value="other">
+        </div>
+        <br>
+        <div>
+            write your message here: <br> <textarea name="message" rows="10" cols="90"></textarea>
+        </div>
+        <br>
+        <div>
+            <input type="submit" value="submit">
+        </div>
+        <br>
+        <div>
+            <input type="reset" value="reset">
+        </div>
+        <br>
+        <div>
+            <label for="car">Select your car:</label>
+            <select id="car" name="car">
+                <option value="toyota">Toyota</option>
+                <option value="honda">Honda</option>
+                <option value="ford">Ford</option>
+            </select>
+        </div>
+        <br>
+
+    </form>
+</body>
+</html>
